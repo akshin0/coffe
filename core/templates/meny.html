@@ -1,0 +1,347 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/css/bootstrap.min.css" integrity="sha384-TX8t27EcRE3e/ihU7zmQxVncDAy5uIKz4rEkgIXeMed4M0jlfIDPvg6uqKI2xXr2" crossorigin="anonymous">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <link rel="stylesheet" href="{% static 'css/style.css' %}">
+        <link rel="stylesheet" href="{% static 'css/mobil.css' %}">
+      
+       
+</head>
+<body>
+    <nav  class="navbar navbar-expand-lg navbar-light" >
+    <img  src="{% static 'img/Logo.svg'%}" width="90"  class="d-inline-block align-top" alt="">
+  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+  <div class="collapse navbar-collapse" id="navbarNavDropdown">
+    <ul class="navbar-nav">
+      <li class="nav-item active">
+        <a class="nav-link" href="{% url 'core:home'  %}">Ana səhifə<span class="sr-only">(current)</span></a>
+      </li>
+      <li class="nav-item active"> 
+        <a class="nav-link" href="index.html#Cashback">Cashback<span class="sr-only">(current)</span></a>
+      </li>
+      <li class="nav-item active">
+        <a class="nav-link" href="index.html#container">Niyə məhz biz?<span class="sr-only">(current)</span></a>
+      </li>
+      <li class="nav-item active">
+        <a class="nav-link" href="index.html#Haqqımızda">Haqqımızda<span class="sr-only">(current)</span></a>
+      </li>
+      <li class="nav-item active">
+        <a class="nav-link" href="index.html#Ünvanlar">Ünvanlar<span class="sr-only">(current)</span></a>
+      </li>
+      <li>
+         <img style="width: 10px; margin-top: 11px; margin-left: 200px;" src="{% static 'img/image_11_Traced_1.svg'%}" alt="">
+         <button type="button" class="btn-salam" data-toggle="modal" data-target=".bd-example-modal-lg">Əlaqə</button>
+
+<div class="modal fade bd-example-modal-lg" tabindex="-1" role="dialog" aria-labelledby="myLargeModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-tapsss row">
+      <div class="modal-div col-md-3">
+      <h1 class="modal-h1">Belvedere</h1>
+      <p class="modal-p">+994 55 555 55 55</p>
+      <p class="modal-p">İ. Qutqaşınlı küç. 103</p>
+      </div>
+      <div class="modal-div col-md-3">
+      <h1 class="modal-h1">Statistika</h1>
+      <p class="modal-p" style="margin: 0">+994 55 555 55 55</p>
+      <p class="modal-p">Bəsti Bağırova küç. 11</p>
+      </div>
+      <div class="modal-div col-md-3">
+      <h1 class="modal-h1">Khatai</h1>
+      <p class="modal-p" style="margin: 0">+994 55 555 55 55</p>
+      <p class="modal-p"> Xocalı pr. 22</p>
+      </div>
+      <div class="modal-div col-md-3">
+      <h1 class="modal-h1">Dede Qorqud</h1>
+      <p class="modal-p" style="margin: 0">+994 55 555 55 55</p>
+      <p class="modal-p">Ceyhun Hacıbəyli küç. 28B</p>
+      </div>
+      <div class="modal-div col-md-3">
+      <h1 class="modal-h1">Sumqayit</h1>
+      <p class="modal-p" style="margin: 0">+994 55 555 55 55</p>
+      <p class="modal-p">Səməd Vurğun küç. 299B</p>
+      </div>
+      <div class="modal-div col-md-3">
+      <h1 class="modal-h1">Bulvar</h1>
+      <p class="modal-p" style="margin: 0">+994 55 555 55 55</p>
+      <p class="modal-p">Dənizkənarı Bulvar</p>
+      </div>
+      <div class="modal-div col-md-3">
+      <h1 class="modal-h1">Ataturk</h1>
+      <p class="modal-p" style="margin: 0">+994 55 555 55 55</p>
+      <p class="modal-p">65 A Atatürk prospekti</p>
+      </div>
+    </div>
+  </div>
+</div>
+      </li>
+      
+     
+    </ul>
+ 
+  </div>
+</nav>
+
+
+
+<div>
+    <img class="meny-img" src="{% static 'img/menyu_cover.jpg'%}" alt="">
+</div>
+
+
+<div style="text-align: center; margin-top: 40px;">
+    <img src="{% static 'img/Group_1.svg'%}" alt="">
+  </div>
+
+<div style="text-align: center; margin-top: 10px; margin-right: 50px;">
+    <h1 style="font-size: 35px; font-weight: 300px; color: #013b4a; font-family: Handlee; margin-right: 100px;">Menyu</h1>
+    <img style="width: 35px; margin-top: -85px; margin-left: 50px; margin-right: 10px; " src="{% static 'img/wired-outline-554-fo.gif'%}" alt="">
+    <h1 style="font-size: 35px; font-family: Handlee, monospace; color: #013b4a; margin-top: -70px; margin-left: 240px; ">Coffelea</h1>
+  <p style="font-size: 10px; margin-left: 60px; margin-top: -10px;">Sənin sevdiyin kimi!</p>
+  <p style="color: #417683; font-size: 10px; margin: -15px; margin-left: 40px; font-family: 'Handlee';">5% servis haqqı</p>
+</div>
+
+  <div class="main-tabs">
+    {% for category in categories   %}
+    <div>
+
+        <button onclick="openCategory(event, 'cat-{{ category.id }}')"  class="main-tab  width {% if forloop.first  %} activate {% endif %}" >{{category.title}}</button>
+      
+      <hr class="hr">
+      
+    </div>
+    {% endfor %}
+  </div> 
+
+ 
+
+    {% for category in categories %}
+ <div id="cat-{{ category.id }}" class="tab-section {% if forloop.first %}active{% endif %}">  
+    <div class="category-tabs text-center ml-auto mr-auto" >
+      {% for post in category.products.all %}
+      <button class="category-tab  {% if forloop.first %}active{% endif %} " onclick="openTab(event, 'post-{{post.id}}', 'cat-{{category.id}}')"> {{post.title}}</button>
+      {% endfor %}
+    </div>
+{% for product in category.products.all %}
+    
+    <div id="product-{{ product.id }}" class="menu-content {% if forloop.first %}active{% endif %}"  >
+      <div >
+        
+        <div style="text-align: center;">
+          <img style="width: 40px;" src="https://static.tildacdn.one/tild6164-3338-4339-b163-653866613537/wired-outline-238-co.gif" alt="">
+          <h1 style="font-size: 19px;">{{product.title}} |S M L</h1>
+          <p style="font-family:  'Handlee';color: #fdae60;font-size: 12px;">{{product.logo}}</p>
+        </div>
+
+      </div>
+       <div class="container container-pad" style="padding: 0 80px;">
+          <div class="row ">
+            {% for item in product.products.all %}
+               <div class="col-md-6">
+              <div class="row">
+                <div class="col-md-12">
+
+                  <div class="menu-item">
+                <h1 class="open-modal-title" data-modal="modal-{{ item.id }}" style="cursor: pointer;text-transform: uppercase;color: #013B4B;" >{{item.name}}</h1>
+                    
+                <div id="modal-{{ item.id }}" class="modal">
+                    <span class="close">&times;</span>
+                    <div class="modal-content">
+                    <img height="300" style="padding: 28px;" src="{{item.img.url}}" alt="Espresso">
+                    <h2  >{{item.name}}</h2>
+                    <p style="font-family: 'TildaSans/SwankyandMooMoo';color: #013b4a;    font-weight: 400">{{item.text}}</p>
+                  </div>
+
+                  </div>
+                  <h1 style="color: #013B4B;">{{item.small_price}}/{{item.large_price}}</h1> 
+              </div>
+                </div>
+              </div>
+               
+            </div>
+            {% endfor %}
+          </div>
+       </div>
+ 
+    </div>
+
+    {% endfor  %}
+
+    </div>
+  {% endfor %}
+
+  
+  
+
+
+
+
+
+
+
+  <footer id=">Ünvanlar" class="text-center text-white" style="background-color: #013B49; ">
+ 
+  
+    <div class="nav" id="nav-tab" role="tablist">
+      {% for location in locations %}
+      <button class="nav-link-1  {% if forloop.first %}active{% endif %}" id="tab-{{location.id}}" data-bs-toggle="tab" data-bs-target="#location-{{location.id}}" type="button" role="tab" aria-controls="nav-home" aria-selected="true">{{location.name}}</button>
+      {% endfor %}
+    </div>
+    
+    <div class="tab-content" id="container">
+    {% for location in locations %}
+    <div class="tab-pane fade {% if forloop.first %}show active{% endif %}" id="location-{{location.id}}" role="tabpanel" aria-labelledby="tab-{{location.id}}">
+      <div style="display: flex;  justify-content: space-around;">
+        <img style="width: 300px;" src="{% static 'img/logo 1.svg'%}" alt="">
+        <div class="dljl">
+          <div >
+          <p style="font-size: 13px; color: #758f98; height: 10px;">{{location.adress}}</p>
+          <p style="font-size: 12px; ">{{location.adress2}}</p>
+          </div>
+          <div style="border-right: 0.1px solid #1B4A58; height: 60px;" ></div>
+          <div>
+            <h1 style="font-size: 13px; color: #758f98; height: 20px;">Nömrə:</h1>
+            <h1 style="font-size: 10px;">{{location.number}}</h1>
+            <img class="nomre" src="{% static 'img/Vector_119_1_animate.svg'%}" alt="">
+          </div>
+          <div style="border-right: 1px solid #1B4A58; height: 60px;"></div>
+          <div>
+            <h1 style="font-size: 13px; color: #758f98;">Biz onlayınıq:</h1>
+            <img src="{% static 'img/inst.svg'%}" alt="">
+            <img src="{% static 'img/fb.svg'%}" alt="">
+            <img src="{% static 'img/tik_tok_1.svg'%}" alt="">
+          </div>
+  
+      </div>
+      </div>
+      <div>
+        {{ location.map|safe }}
+      </div>
+        <div class=" p-3  footer-div">
+      <a class="text-white footer-a" href="#">Gizlilik Siyasəti</a>
+      <a class="text-white footer-a" href="#">@2025 CoffeeLea</a>
+      <a class="text-white footer-a" href="#">Saytın İnkişafı</a>
+    </div> 
+    </div>
+    {% endfor %}
+  </div>
+  </footer>
+
+
+  <script>
+function openCategory(evt, catId) {
+  let i, sections, catBtns;
+
+  // bütün categoryləri gizlət
+  sections = document.getElementsByClassName("tab-section");
+  for (i = 0; i < sections.length; i++) {
+    sections[i].classList.remove("active");
+  }
+
+  // bütün category düymələrindən active sil
+  catBtns = document.getElementsByClassName("main-tab");
+  for (i = 0; i < catBtns.length; i++) {
+    catBtns[i].classList.remove("active");
+  }
+
+  // seçilən categorını göstər
+  document.getElementById(catId).classList.add("active");
+  evt.currentTarget.classList.add("active");
+}
+
+
+function openTab(evt, postId, catId) {
+  let i, contents, tabBtns, container;
+
+  // yalnız həmin category içində menu-contentləri tap
+  container = document.getElementById(catId);
+  contents = container.getElementsByClassName("menu-content");
+  for (i = 0; i < contents.length; i++) {
+    contents[i].classList.remove("active");
+  }
+
+  // yalnız həmin category içində düymələri tap
+  tabBtns = container.getElementsByClassName("category-tab");
+  for (i = 0; i < tabBtns.length; i++) {
+    tabBtns[i].classList.remove("active");
+  }
+
+  // seçilən postu göstər
+  document.getElementById(postId).classList.add("active");
+  evt.currentTarget.classList.add("active");
+}
+</script>
+
+ 
+
+  
+<script>
+
+document.addEventListener("DOMContentLoaded", function () {
+  const modalTitles = document.querySelectorAll(".open-modal-title");
+  const modals = document.querySelectorAll(".modal");
+   
+  modalTitles.forEach(title => {
+    title.addEventListener("click", () => {
+      const modalId = title.getAttribute("data-modal");
+      const modal = document.getElementById(modalId);
+      modal.style.display = "block";
+      document.body.style.overflow = "hidden";
+    });
+  });
+
+   
+
+  window.addEventListener("click", (e) => {
+    modals.forEach(modal => {
+      if (e.target === modal) {
+        closeAllModals();
+      }
+    });
+  });
+
+  function closeAllModals() {
+    modals.forEach(modal => {
+      modal.style.display = "none";
+    });
+    document.body.style.overflow = "auto";
+  }
+});
+
+console.log(document.querySelectorAll('.open-modal-title').length);
+console.log(document.querySelectorAll('.menu-content').length);
+
+
+ 
+</script>
+<script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/js/bootstrap.bundle.min.js"></script>
+<!-- <script src="{% static 'js/main.js' %}" defer></script> -->
+
+ <script src="{% static 'js/main.js' %}"></script>
+<script type="text/javascript" src="//code.jquery.com/jquery-1.11.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+  <script type="text/javascript" src="//code.jquery.com/jquery-migrate-1.2.1.min.js"></script>
+  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"
+    integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj"
+    crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-ho+j7jyWK8fNQe+A12Hb8AhRq26LrZ/JpcUGGOn+Y7RsweNrtN/tE3MoK7ZeZDyx"
+    crossorigin="anonymous"></script>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js" integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=" crossorigin="anonymous"></script>   
+
+</body>
+</html>
+
+
+
+
+
+
