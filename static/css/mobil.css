@@ -15,4 +15,7 @@ video{
 .map {
     width: 100% !important;
 }
+.main-text{
+    margin-left:     71px !important;
+}
 }

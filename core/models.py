@@ -60,11 +60,11 @@ class Product(models.Model):
     
 class Item(models.Model):
     name = models.CharField(max_length=160) 
-    large_price = models.DecimalField( max_digits = 5, decimal_places = 2)
-    big_price = models.DecimalField( max_digits = 5, decimal_places = 2)
+    large_price = models.DecimalField( max_digits = 5, decimal_places = 2, null=True, blank=True)
+    big_price = models.DecimalField( max_digits = 5, decimal_places = 2, null=True, blank=True)
     picture = models.ImageField(upload_to="post")
     title = models.CharField(max_length=120)
-    product = models.ManyToManyField(Product) 
+    product = models.ManyToManyField(Product)
 
     created_at = models.DateTimeField(auto_now_add=True)
     updated_at = models.DateTimeField(auto_now_add=True)

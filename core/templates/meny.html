@@ -25,19 +25,19 @@
         <a class="nav-link" href="{% url 'core:home'  %}">Ana səhifə<span class="sr-only">(current)</span></a>
       </li>
       <li class="nav-item active"> 
-        <a class="nav-link" href="index.html#Cashback">Cashback<span class="sr-only">(current)</span></a>
+        <a class="nav-link" href="{% url 'core:home' %}#Chashback">Cashback<span class="sr-only">(current)</span></a>
       </li>
       <li class="nav-item active">
-        <a class="nav-link" href="index.html#container">Niyə məhz biz?<span class="sr-only">(current)</span></a>
+        <a class="nav-link" href="{% url 'core:home' %}#container">Niyə məhz biz?<span class="sr-only">(current)</span></a>
       </li>
       <li class="nav-item active">
-        <a class="nav-link" href="index.html#Haqqımızda">Haqqımızda<span class="sr-only">(current)</span></a>
+        <a class="nav-link" href="{% url 'core:home' %}#Haqqımızda">Haqqımızda<span class="sr-only">(current)</span></a>
       </li>
       <li class="nav-item active">
-        <a class="nav-link" href="index.html#Ünvanlar">Ünvanlar<span class="sr-only">(current)</span></a>
+        <a class="nav-link" href="{% url 'core:home' %}#Ünvanlar">Ünvanlar<span class="sr-only">(current)</span></a>
       </li>
       <li>
-         <img style="width: 10px; margin-top: 11px; margin-left: 200px;" src="{% static 'img/image_11_Traced_1.svg'%}" alt="">
+         <img style="width: 10px; margin-top: -4px; margin-left: 200px;" src="{% static 'img/image_11_Traced_1.svg'%}" alt="">
          <button type="button" class="btn-salam" data-toggle="modal" data-target=".bd-example-modal-lg">Əlaqə</button>
 
 <div class="modal fade bd-example-modal-lg" tabindex="-1" role="dialog" aria-labelledby="myLargeModalLabel" aria-hidden="true">
@@ -125,25 +125,25 @@
     {% for category in categories %}
  <div id="cat-{{ category.id }}" class="tab-section {% if forloop.first %}active{% endif %}">  
     <div class="category-tabs text-center ml-auto mr-auto" >
-      {% for post in category.products.all %}
-      <button class="category-tab  {% if forloop.first %}active{% endif %} " onclick="openTab(event, 'post-{{post.id}}', 'cat-{{category.id}}')"> {{post.title}}</button>
+      {% for product in category.product_set.all %}
+      <button class="category-tab  {% if forloop.first %}active{% endif %} " onclick="openTab(event, 'product-{{product.id}}', 'cat-{{category.id}}')"> {{product.title}}</button>
       {% endfor %}
     </div>
-{% for product in category.products.all %}
+{% for product in category.product_set.all %}
     
     <div id="product-{{ product.id }}" class="menu-content {% if forloop.first %}active{% endif %}"  >
       <div >
         
         <div style="text-align: center;">
-          <img style="width: 40px;" src="https://static.tildacdn.one/tild6164-3338-4339-b163-653866613537/wired-outline-238-co.gif" alt="">
+          <img style="width: 40px;" src="{{product.logo.url}}" alt="">
           <h1 style="font-size: 19px;">{{product.title}} |S M L</h1>
-          <p style="font-family:  'Handlee';color: #fdae60;font-size: 12px;">{{product.logo}}</p>
+          <p style="font-family:  'Handlee';color: #fdae60;font-size: 12px;">{{product.title}}</p>
         </div>
 
       </div>
        <div class="container container-pad" style="padding: 0 80px;">
           <div class="row ">
-            {% for item in product.products.all %}
+            {% for item in product.item_set.all %}
                <div class="col-md-6">
               <div class="row">
                 <div class="col-md-12">
@@ -152,15 +152,14 @@
                 <h1 class="open-modal-title" data-modal="modal-{{ item.id }}" style="cursor: pointer;text-transform: uppercase;color: #013B4B;" >{{item.name}}</h1>
                     
                 <div id="modal-{{ item.id }}" class="modal">
-                    <span class="close">&times;</span>
-                    <div class="modal-content">
-                    <img height="300" style="padding: 28px;" src="{{item.img.url}}" alt="Espresso">
-                    <h2  >{{item.name}}</h2>
-                    <p style="font-family: 'TildaSans/SwankyandMooMoo';color: #013b4a;    font-weight: 400">{{item.text}}</p>
+                  
+                    <div class="modal-content" style="display: block; height: 400px;">
+                    <img height="300" style="padding: 28px;" src="{{item.picture.url}}" alt="Espresso">
+                    <h2>{{item.name}}</h2>
                   </div>
 
                   </div>
-                  <h1 style="color: #013B4B;">{{item.small_price}}/{{item.large_price}}</h1> 
+                  <h1 style="color: #013B4B;">{{item.large_price}}/{{item.big_price}}</h1> 
               </div>
                 </div>
               </div>
@@ -226,7 +225,7 @@
       </div>
         <div class=" p-3  footer-div">
       <a class="text-white footer-a" href="#">Gizlilik Siyasəti</a>
-      <a class="text-white footer-a" href="#">@2025 CoffeeLea</a>
+      <a class="text-white footer-a" href="#">@2026 CoffeeLea</a>
       <a class="text-white footer-a" href="#">Saytın İnkişafı</a>
     </div> 
     </div>
@@ -321,10 +320,7 @@ console.log(document.querySelectorAll('.menu-content').length);
 
  
 </script>
-<script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/js/bootstrap.bundle.min.js"></script>
-<!-- <script src="{% static 'js/main.js' %}" defer></script> -->
-
+ 
  <script src="{% static 'js/main.js' %}"></script>
 <script type="text/javascript" src="//code.jquery.com/jquery-1.11.0.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>

@@ -572,7 +572,6 @@ video{
   justify-content: space-around;
     display: flex;
 }
-
 .modal-h1{
   color: #013B49;
   font-size: 18px; 
@@ -588,8 +587,11 @@ video{
  
 .btn-salam{
   border: none;
-  margin-top: 5px;
-  background-color: white;
+  margin-top: 10px;
+  background-color: transparent;
+  font-family: 'Handlee';
+  font-size: 14px;
+
 }
 
 /* menu.html  */
@@ -839,4 +841,11 @@ video{
 }
 .logo-footer{
   width: 300px;
+}
+
+.oooo{
+  width: 120px; 
+  z-index: 1px; 
+  position: relative;
+  left: 20px;
 }
